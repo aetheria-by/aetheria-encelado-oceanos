@@ -1,3 +1,5 @@
+| [🇧🇷 Português](2026-12-05-metano-encelado.md) | [🇷🇺 Русский](2026-12-05-metano-encelado.ru.md) | [🇬🇧 English](2026-12-05-metano-encelado.en.md) | [🇪🇸 Català](2026-12-05-metano-encelado.ca.md) |
+
 # Metano em Encélado: o que a pluma permite inferir — e o que permanece em aberto
 
 **Análise científica | 5 de dezembro de 2026**  

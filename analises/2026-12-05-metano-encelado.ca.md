@@ -1,8 +1,6 @@
 > **Nota:** l'original en portuguès és l'autoritat. Aquesta és una traducció al català.
->
-> | 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-> |---|---|---|---|
-> | [Portuguès](2026-12-05-metano-encelado.md) | Русский | English | Català |
+
+| [🇧🇷 Português](2026-12-05-metano-encelado.md) | [🇷🇺 Русский](2026-12-05-metano-encelado.ru.md) | [🇬🇧 English](2026-12-05-metano-encelado.en.md) | [🇪🇸 Català](2026-12-05-metano-encelado.ca.md) |
 
 # Metà a Encèlad: el que la ploma permet inferir — i el que roman obert
 

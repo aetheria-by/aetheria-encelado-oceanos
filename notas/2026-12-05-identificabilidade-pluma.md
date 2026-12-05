@@ -1,3 +1,5 @@
+| [🇧🇷 Português](2026-12-05-identificabilidade-pluma.md) | [🇷🇺 Русский](2026-12-05-identificabilidade-pluma.ru.md) | [🇬🇧 English](2026-12-05-identificabilidade-pluma.en.md) | [🇪🇸 Català](2026-12-05-identificabilidade-pluma.ca.md) |
+
 # Encélado: por que a pluma não identifica sozinha a fonte do metano
 
 **Nota de pesquisa independente, 5 de dezembro de 2026.** Trata-se de uma ilustração matemática, não de uma estimativa da química de Encélado, de uma simulação calibrada ou de evidência de vida.

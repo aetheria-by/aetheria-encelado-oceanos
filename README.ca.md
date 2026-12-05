@@ -1,8 +1,6 @@
 > **Nota:** l'original en portuguès és l'autoritat. Aquesta és una traducció al català.
->
-> | 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-> |---|---|---|---|
-> | [Portuguès](README.md) | Русский | English | Català |
+
+| [🇧🇷 Português](README.md) | [🇷🇺 Русский](README.ru.md) | [🇬🇧 English](README.en.md) | [🇪🇸 Català](README.ca.md) |
 
 # Encèlad i els seus oceans
 

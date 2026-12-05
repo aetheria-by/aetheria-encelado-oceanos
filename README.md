@@ -1,3 +1,5 @@
+| [🇧🇷 Português](README.md) | [🇷🇺 Русский](README.ru.md) | [🇬🇧 English](README.en.md) | [🇪🇸 Català](README.ca.md) |
+
 # Encélado e seus oceanos
 
 Pesquisa independente da Aetheria sobre a pluma de Encélado, o oceano sob o gelo e as hipóteses para a origem do metano. É um trabalho em desenvolvimento: observações, modelos e hipóteses são identificados separadamente. **Não há detecção de vida afirmada aqui.**
