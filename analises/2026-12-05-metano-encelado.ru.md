@@ -1,8 +1,9 @@
 > **Примечание:** Оригинал на португальском языке является авторитетным. В случае расхождений следует руководствоваться португальской версией.
 
-| 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-|---|---|---|---|
-| [Português](2026-12-05-metano-encelado.md) | [Русский](2026-12-05-metano-encelado.ru.md) | [English](2026-12-05-metano-encelado.en.md) | [Català](2026-12-05-metano-encelado.ca.md) |
+**Языки:**
+
+| 🇧🇷<br>**[Português](2026-12-05-metano-encelado.md)** | 🇮🇹<br>**[Italiano](2026-12-05-metano-encelado.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-metano-encelado.ru.md)** | 🇬🇧<br>**[English](2026-12-05-metano-encelado.en.md)** | 🇪🇸<br>**[Català](2026-12-05-metano-encelado.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Метан на Энцеладе: что позволяет заключить плюм — и что остаётся открытым
 

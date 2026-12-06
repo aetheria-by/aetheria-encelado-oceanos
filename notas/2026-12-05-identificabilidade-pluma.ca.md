@@ -1,6 +1,9 @@
 > **Nota:** l'original en portuguès és l'autoritat. Aquesta és una traducció al català.
 
-| [🇧🇷 Português](2026-12-05-identificabilidade-pluma.md) | [🇷🇺 Русский](2026-12-05-identificabilidade-pluma.ru.md) | [🇬🇧 English](2026-12-05-identificabilidade-pluma.en.md) | [🇪🇸 Català](2026-12-05-identificabilidade-pluma.ca.md) |
+**Idiomes:**
+
+| 🇧🇷<br>**[Português](2026-12-05-identificabilidade-pluma.md)** | 🇮🇹<br>**[Italiano](2026-12-05-identificabilidade-pluma.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-identificabilidade-pluma.ru.md)** | 🇬🇧<br>**[English](2026-12-05-identificabilidade-pluma.en.md)** | 🇪🇸<br>**[Català](2026-12-05-identificabilidade-pluma.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Encèlad: per què la ploma no identifica per si sola la font del metà
 

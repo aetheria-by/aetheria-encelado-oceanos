@@ -1,8 +1,9 @@
 > **Примечание:** португальский язык является авторитетным оригиналом этого документа. Этот перевод на русский язык приводится для удобства; в случае расхождений следует руководствоваться португальским текстом.
 
-| 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-| --- | --- | --- | --- |
-| [Português](2026-12-05-identificabilidade-pluma.md) | [Русский](2026-12-05-identificabilidade-pluma.ru.md) | [English](2026-12-05-identificabilidade-pluma.en.md) | [Català](2026-12-05-identificabilidade-pluma.ca.md) |
+**Языки:**
+
+| 🇧🇷<br>**[Português](2026-12-05-identificabilidade-pluma.md)** | 🇮🇹<br>**[Italiano](2026-12-05-identificabilidade-pluma.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-identificabilidade-pluma.ru.md)** | 🇬🇧<br>**[English](2026-12-05-identificabilidade-pluma.en.md)** | 🇪🇸<br>**[Català](2026-12-05-identificabilidade-pluma.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Энцелад: почему плюм сам по себе не определяет источник метана
 

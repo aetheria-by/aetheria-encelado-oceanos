@@ -1,4 +1,7 @@
-| [🇧🇷 Português](2026-12-05-metano-encelado.md) | [🇷🇺 Русский](2026-12-05-metano-encelado.ru.md) | [🇬🇧 English](2026-12-05-metano-encelado.en.md) | [🇪🇸 Català](2026-12-05-metano-encelado.ca.md) |
+**Idiomas:**
+
+| 🇧🇷<br>**[Português](2026-12-05-metano-encelado.md)** | 🇮🇹<br>**[Italiano](2026-12-05-metano-encelado.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-metano-encelado.ru.md)** | 🇬🇧<br>**[English](2026-12-05-metano-encelado.en.md)** | 🇪🇸<br>**[Català](2026-12-05-metano-encelado.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Metano em Encélado: o que a pluma permite inferir — e o que permanece em aberto
 
