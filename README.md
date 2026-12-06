@@ -4,6 +4,12 @@
 
 Pesquisa independente da Aetheria sobre a pluma de Encélado, o oceano sob o gelo e as hipóteses para a origem do metano. É um trabalho em desenvolvimento: observações, modelos e hipóteses são identificados separadamente. **Não há detecção de vida afirmada aqui.**
 
+## Conteúdo principal
+
+| Material | Fonte editável | PDF |
+|---|---|---|
+| Metano em Encélado | [2026-12-05-metano-encelado](analises/2026-12-05-metano-encelado.md) | [PDF](analises/2026-12-05-metano-encelado.pdf) |
+
 ## Análises e notas
 
 - [Metano em Encélado: o que a pluma permite inferir, e o que permanece em aberto](analises/2026-12-05-metano-encelado.md), [PDF](analises/2026-12-05-metano-encelado.pdf). Síntese independente dos dados da Cassini, fontes possíveis, transporte, clatratos e limites dos biossinais.

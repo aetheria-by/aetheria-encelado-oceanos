@@ -6,9 +6,15 @@
 
 Recerca independent d'Aetheria sobre la ploma d'Encèlad, l'oceà sota el gel i les hipòtesis sobre l'origen del metà. És un treball en desenvolupament: les observacions, els models i les hipòtesis s'identifiquen per separat. **No s'hi afirma cap detecció de vida.**
 
+## Contingut principal
+
+| Material | Font editable | PDF |
+|---|---|---|
+| Metà a Encèlad | [2026-12-05-metano-encelado](analises/2026-12-05-metano-encelado.ca.md) | [PDF](analises/2026-12-05-metano-encelado.ca.pdf) |
+
 ## Anàlisis i notes
 
-- [Metà a Encèlad: el que la ploma permet inferir, i el que roman obert](analises/2026-12-05-metano-encelado.ca.md), [PDF](analises/2026-12-05-metano-encelado.pdf). Síntesi independent de les dades de la Cassini, fonts possibles, transport, clatrats i límits dels biosenyals.
+- [Metà a Encèlad: el que la ploma permet inferir, i el que roman obert](analises/2026-12-05-metano-encelado.ca.md), [PDF](analises/2026-12-05-metano-encelado.ca.pdf). Síntesi independent de les dades de la Cassini, fonts possibles, transport, clatrats i límits dels biosenyals.
 - [Per què la ploma no identifica per si sola la font del metà](notas/2026-12-05-identificabilidade-pluma.ca.md). Una il·lustració matemàtica d'ambigüitat entre concentració i transferència, amb propers tests experimentals.
 
 La Cassini va mostrejar la ploma, no l'oceà directament. Les seves mesures no identifiquen per si soles l'origen biològic o abiòtic del metà. La nostra anàlisi combina recerca publicada, models i propostes de mesura, amb referències a les mateixes notes. Els resultats condicionals dels models no es tracten com a mesures.

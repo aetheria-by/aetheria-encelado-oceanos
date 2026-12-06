@@ -6,9 +6,15 @@ Portuguese is the authoritative original.
 
 Independent research by Aetheria on the Enceladus plume, the ocean beneath the ice, and the hypotheses for the origin of methane. It is a work in progress: observations, models and hypotheses are identified separately. **No detection of life is asserted here.**
 
+## Main contents
+
+| Material | Editable source | PDF |
+|---|---|---|
+| Methane on Enceladus | [2026-12-05-metano-encelado](analises/2026-12-05-metano-encelado.en.md) | [PDF](analises/2026-12-05-metano-encelado.en.pdf) |
+
 ## Analyses and notes
 
-- [Methane on Enceladus: what the plume allows us to infer, and what remains open](analises/2026-12-05-metano-encelado.en.md), [PDF](analises/2026-12-05-metano-encelado.pdf). Independent synthesis of the Cassini data, possible sources, transport, clathrates and limits of biosignatures.
+- [Methane on Enceladus: what the plume allows us to infer, and what remains open](analises/2026-12-05-metano-encelado.en.md), [PDF](analises/2026-12-05-metano-encelado.en.pdf). Independent synthesis of the Cassini data, possible sources, transport, clathrates and limits of biosignatures.
 - [Why the plume alone does not identify the source of methane](notas/2026-12-05-identificabilidade-pluma.en.md). A mathematical illustration of ambiguity between concentration and transfer, with next experimental tests.
 
 Cassini sampled the plume, not the ocean directly. Its measurements do not by themselves identify the biological or abiotic origin of methane. Our analysis combines published research, models and proposed measurements, with references in the notes themselves. Conditional results from models are not treated as measurements.
