@@ -2,7 +2,7 @@ Portuguese is the authoritative original.
 
 **Languages:**
 
-| 🇧🇷<br>**[Português](2026-12-05-metano-encelado.md)** | 🇮🇹<br>**[Italiano](2026-12-05-metano-encelado.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-metano-encelado.ru.md)** | <a href="2026-12-05-metano-encelado.sco.md"><img alt="🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scots" src="https://img.shields.io/badge/Scots-0065BF?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MCAzNiI%2BPHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjMDA2NUJGIi8%2BPHBhdGggZD0iTTAgMCBMNjAgMzYgTTYwIDAgTDAgMzYiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI3Ii8%2BPC9zdmc%2B"></a> | 🇬🇧<br>**[English](2026-12-05-metano-encelado.en.md)** | 🇪🇸<br>**[Català](2026-12-05-metano-encelado.ca.md)** |
+| 🇧🇷<br>**[Português](2026-12-05-metano-encelado.md)** | 🇮🇹<br>**[Italiano](2026-12-05-metano-encelado.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-metano-encelado.ru.md)** | 🏴󠁧󠁢󠁳󠁣󠁴󠁿<br>**[Scots](2026-12-05-metano-encelado.sco.md)** | 🇬🇧<br>**[English](2026-12-05-metano-encelado.en.md)** | 🇪🇸<br>**[Català](2026-12-05-metano-encelado.ca.md)** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 
 # Methane on Enceladus: what the plume allows us to infer — and what remains open
